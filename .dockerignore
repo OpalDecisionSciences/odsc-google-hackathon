@@ -60,7 +60,10 @@ tests/
 .pytest_cache/
 .coverage
 
-# Documentation
+# Documentation: keep the four files the hackathon smoke test (TEST.sh) requires inside the image
 docs/
 *.md
 !README.md
+!ARCHITECTURE.md
+!EXPLANATION.md
+!DEMO.md
